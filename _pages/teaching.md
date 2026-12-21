@@ -9,6 +9,10 @@ nav_order: 4
 
 ### University of Pittsburgh
 
+- Fall 2026, teaching assistant for `Applied Statistical Methods (STAT 1000)` (Instructors: [Dr. Nikolas Siapoutis](https://www.stat.pitt.edu/people/nikolas-siapoutis) and [Dr. Alina R. Kuvelkar](https://www.stat.pitt.edu/people/alina-r-kuvelkar)).
+
+- Fall 2025, teaching assistant for `Applied Statistical Methods (STAT 1000)` (Instructor: [Dr. Alina R. Kuvelkar](https://www.stat.pitt.edu/people/alina-r-kuvelkar)).
+
 - Spring 2025, teaching assistant for `Applied Statistical Methods (STAT 1000)` (Instructor: [Ruth Mihalyi](https://www.stat.pitt.edu/people/ruth-mihalyi)).
 
 - Fall 2024, teaching assistant for `Data Science Foundations (STAT 1060)` (Instructor: [Dr. Nikolas Siapoutis](https://www.stat.pitt.edu/people/nikolas-siapoutis)).
