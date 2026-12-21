@@ -1,8 +1,8 @@
 ---
 layout: post
-date: 2023-11-05 03:20:00-0400
+date: 2026-12-20
 inline: true
 related_posts: false
 ---
 
-Website opens! :sparkles: :smile:
+Our [review of SMART design and analysis](https://doi.org/10.1002/wics.70084) has been published in *WIREs Computational Statistics*.

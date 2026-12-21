@@ -2,7 +2,6 @@
 layout: page
 permalink: /publications/
 title: Publications
-description: Hope I have one soon!
 nav: true
 nav_order: 2
 ---
